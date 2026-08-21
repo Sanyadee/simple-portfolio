@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!-- about section -->
+      <section class="about-section" id="about">
+        <div class="picture-container">
+          <img src="./pic.jpeg" alt="my picture" class="picture" />
+        </div>
+        <div class="about-card-container">
+          <h2>About me</h2>
+          <div class="card">
+            <p>Const name = "Sanya Daniel Ayomide"</p>
+            <p>Const role = "Front-End Intern"</p>
+            <p>Const education = "Bsc Computer Science"</p>
+            <p>
+              const descrition = "I am an asiring front end dev that builds user
+              friendly and responsive web pages"
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- skills section -->
+      <section class="skills-section" id="skills">
+        <h2>Skills</h2>
+        <div class="skills-card-container">
+          <div class="skills-card">
+            <h2>Technical Skills</h2>
+            <ul>
+              <li>Languages: HTML5, CSS3, JavaScript (ES6+)</li>
+              <li>Frameworks/Libraries: React.js, Next.js</li>
+              <li>Styling: Tailwind CSS, Bootstrap</li>
+              <li>Version Control: Git & GitHub</li>
+              <li>Tools: VS Code, Chrome DevTools, Figma (basic)</li>
+              <li>
+                Web Concepts: Responsive Design, Cross-Browser Compatibility,
+                Component-Based Architecture
+              </li>
+            </ul>
+          </div>
+          <div class="skills-card">
+            <h2>Core Skills</h2>
+            <ul>
+              <li>User Interface (UI) Development</li>
+              <li>Problem Solving & Debugging</li>
+              <li>Team Collaboration</li>
+              <li>Time Management</li>
+              <li>Attention to Detail</li>
+              <li>Continuous Learning</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <!-- projects section -->
+      <section class="projects-section" id="projects">
+        <h2>Projects</h2>
+        <div class="project-card-container">
+          <div class="project-cards">
+            <img src="./img/Screenshot (7).png" alt="" />
+            <div class="card-text">
+              <h2>To do List</h2>
+              <p>
+                This is a to do list created using react, it allows useres input
+                thier to do list and it also filters by completed too.
+              </p>
+              <p>
+                Here is the link :
+                <a href="https://inventory-xwoi.vercel.app/">Project 1</a>
+              </p>
+            </div>
+          </div>
+          <div class="project-cards">
+            <img src="./img/Screenshot (6).png" alt="" />
+            <div class="card-text">
+              <h2>Mega Mart Design</h2>
+              <p>
+                This is a landing page for a website. it was built using react
+              </p>
+              <p>
+                Here is the link :
+                <a href="https://testing-fig-sage.vercel.app">Project 2</a>
+              </p>
+            </div>
+          </div>
+          <div class="project-cards">
+            <img src="./img/Screenshot (8).png" alt="" />
+            <div class="card-text">
+              <h2>Atherfield Desgin</h2>
+              <p>
+                This is also a landing page it was created using HTML, CSS and a
+                little bit of java Script
+              </p>
+              <p>
+                Here is the link :
+                <a href="https://test-sundry-eyvd.vercel.app/">Project 3</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section contact us -->
+      <section class="contact-us-section" id="contact">
+        <h2>
+          <p>Lets Work Together</p>
+          <p>Have a project in mind?</p>
+        </h2>
+        <div class="contact-content">
+          <div class="contact-text">
+            <h2>Contact details</h2>
+            <p>Email : Sanyadaniel720@gmail.com</p>
+            <p>Phone : 07032316115</p>
+            <p>Location : Lagos Nigeria</p>
+          </div>
+          <div class="form-container">
+            <form action="">
+              <label for=""><h2>Contact Me</h2></label>
+              <label for="name">Name</label>
+              <input type="text" placeholder="Enter Your Name" />
+              <label for="email">Email</label>
+              <input
+                type="email"
+                name=""
+                id=""
+                placeholder="Enter Your Email"
+              />
+              <label for="subject">Subject</label>
+              <input type="text" placeholder="Enter Subject" />
+              <label for="message">Message</label>
+              <textarea
+                name="message"
+                id=""
+                placeholder="Enter Your Message "
+              ></textarea>
+              <a href="">Submit</a>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
